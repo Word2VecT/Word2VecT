@@ -2,7 +2,7 @@
 
 ## 👨🏻‍💻 About Me
 
-- 🤔 Learning NLP、DL、LLM especially Data4LLM and LLM4data.
+- 🤔 Learning NLP、DL、LLM especially Data centric AI.
 - 🏫 Currently a master's student in the [Department of Automation (DA)](https://www.au.tsinghua.edu.cn/), [Tsinghua University (THU)](https://www.tsinghua.edu.cn/).
 - 🎓 Major in Artificial Intelligence (AI).
 - 🔭 Stay hungry, stay foolish.
