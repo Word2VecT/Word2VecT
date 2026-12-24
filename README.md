@@ -9,47 +9,39 @@
 
 ## 🤝 Connect with Me
 
-<span align="left">
-  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="mailto:tangzinan@bupt.edu.cn" target=_blank">
-      <img src="https://img.shields.io/badge/email-white?style=social&logo=gmail&label=tangzinan@bupt.edu.cn">
-    </a>
-  </p>
-  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-    <a href="https://github.com/Word2VecT" target="_blank">
-      <img src="https://img.shields.io/badge/github-white?style=social&logo=github&label=Word2VecT">
-    </a>
-  </p>
-  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="https://zinantang.works" target="_blank">
-      <img src="https://img.shields.io/badge/Personal-Blog-blue?style=social&logo=homepage">
-    </a>
-  </p>
-</span>
-
-<!-- <table align="center" width="100%">
-  <tr>
-    <td align="center" valign="middle" width="26%">
-      <a href="https://github.com/anuraghazra/convoychat">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Word2VecT&layout=compact&langs_count=6" alt="Top Languages" style="width: 100%; height: 100%; object-fit: contain;"/>
-      </a>
-    </td>
-    <td align="center" valign="middle" width="33%">
-      <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img src="https://github-readme-stats.vercel.app/api?username=Word2VecT&show_icons=true&count_private=true" alt="GitHub Stats" style="width: 100%; height: 100%; object-fit: contain;"/>
-      </a>
-    </td>
-    <td align="center" valign="middle" width="41%">
-      <a href="https://github.com/Word2VecT">
-        <img src="https://github-profile-trophy.vercel.app/?username=Word2VecT&theme=onedark&title=MultiLanguage,Joined2020,Commits,Experience&row=1&column=3" alt="Trophy" style="width: 100%; height: 100%; object-fit: contain;"/>
-      </a>
-    </td>
-  </tr>
-</table> -->
+<p align="left">
+  <a href="mailto:tangzinan@bupt.edu.cn" target="_blank">
+    <img src="https://img.shields.io/badge/email-white?style=social&logo=gmail&label=tangzinan@bupt.edu.cn" alt="Email">
+  </a>&nbsp;&nbsp;
+  <a href="https://github.com/Word2VecT" target="_blank">
+    <img src="https://img.shields.io/badge/github-white?style=social&logo=github&label=Word2VecT" alt="GitHub">
+  </a>&nbsp;&nbsp;
+  <a href="https://zinantang.works" target="_blank">
+    <img src="https://img.shields.io/badge/Personal-Blog-blue?style=social&logo=homepage" alt="Personal Blog">
+  </a>
+</p>
 
 ## 📏 Used Skills
 
-<img src="https://img.shields.io/badge/chatGPT-74aa9c?style=flat-square&logo=openai&logoColor=white" style="display: inline-block;" /> and <img src="https://img.shields.io/badge/google%20gemini-8E75B2?style=flat-square&logo=google%20gemini&logoColor=white" style="display: inline-block;" />.
+<p>
+  <strong>AI：</strong>
+  <img alt="ChatGPT" height="20" align="absmiddle" src="https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgZmlsbC1ydWxlPSJldmVub2RkIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggZD0iTTkuMjA1IDguNjU4di0yLjI2YzAtLjE5LjA3Mi0uMzMzLjIzOC0uNDI4bDQuNTQzLTIuNjE2Yy42MTktLjM1NyAxLjM1Ni0uNTIzIDIuMTE3LS41MjMgMi44NTQgMCA0LjY2MiAyLjIxMiA0LjY2MiA0LjU2NiAwIC4xNjcgMCAuMzU3LS4wMjQuNTQ3bC00LjcxLTIuNzU5YS43OTcuNzk3IDAgMDAtLjg1NiAwbC01Ljk3IDMuNDczem0xMC42MDkgOC44VjEyLjA2YzAtLjMzMy0uMTQzLS41Ny0uNDI5LS43MzdsLTUuOTctMy40NzMgMS45NS0xLjExOGEuNDMzLjQzMyAwIDAxLjQ3NiAwbDQuNTQzIDIuNjE3YzEuMzA5Ljc2IDIuMTg5IDIuMzc4IDIuMTg5IDMuOTQ4IDAgMS44MDgtMS4wNyAzLjQ3My0yLjc2IDQuMTYzek03LjgwMiAxMi43MDNsLTEuOTUtMS4xNDJjLS4xNjctLjA5NS0uMjM5LS4yMzgtLjIzOS0uNDI4VjUuODk5YzAtMi41NDUgMS45NS00LjQ3MiA0LjU5MS00LjQ3MiAxIDAgMS45MjcuMzMzIDIuNzEyLjkyOEw4LjIzIDUuMDY3Yy0uMjg1LjE2Ni0uNDI4LjQwNC0uNDI4LjczN3Y2Ljg5OHpNMTIgMTUuMTI4bC0yLjc5NS0xLjU3di0zLjMzTDEyIDguNjU4bDIuNzk1IDEuNTd2My4zM0wxMiAxNS4xMjh6bTEuNzk2IDcuMjNjLTEgMC0xLjkyNy0uMzMyLTIuNzEyLS45MjdsNC42ODYtMi43MTJjLjI4NS0uMTY2LjQyOC0uNDA0LjQyOC0uNzM3di02Ljg5OGwxLjk3NCAxLjE0MmMuMTY3LjA5NS4yMzguMjM4LjIzOC40Mjh2NS4yMzNjMCAyLjU0NS0xLjk3NCA0LjQ3Mi00LjYxNCA0LjQ3MnptLTUuNjM3LTUuMzAzbC00LjU0NC0yLjYxN2MtMS4zMDgtLjc2MS0yLjE4OC0yLjM3OC0yLjE4OC0zLjk0OEE0LjQ4MiA0LjQ4MiAwIDAxNC4yMSA2LjMyN3Y1LjQyM2MwIC4zMzMuMTQzLjU3MS40MjguNzM4bDUuOTQ3IDMuNDQ5LTEuOTUgMS4xMThhLjQzMi40MzIgMCAwMS0uNDc2IDB6bS0uMjYyIDMuOWMtMi42ODggMC00LjY2Mi0yLjAyMS00LjY2Mi00LjUxOSAwLS4xOS4wMjQtLjM4LjA0Ny0uNTdsNC42ODYgMi43MWMuMjg2LjE2Ny41NzEuMTY3Ljg1NiAwbDUuOTctMy40NDh2Mi4yNmMwIC4xOS0uMDcuMzMzLS4yMzcuNDI4bC00LjU0MyAyLjYxNmMtLjYxOS4zNTctMS4zNTYuNTIzLTIuMTE3LjUyM3ptNS44OTkgMi44M2E1Ljk0NyA1Ljk0NyAwIDAwNS44MjctNC43NTZDMjIuMjg3IDE4LjMzOSAyNCAxNS44NCAyNCAxMy4yOTZjMC0xLjY2NS0uNzEzLTMuMjgyLTEuOTk4LTQuNDQ4LjExOS0uNS4xOS0uOTk5LjE5LTEuNDk4IDAtMy40MDEtMi43NTktNS45NDctNS45NDYtNS45NDctLjY0MiAwLTEuMjYuMDk1LTEuODguMzFBNS45NjIgNS45NjIgMCAwMDEwLjIwNSAwYTUuOTQ3IDUuOTQ3IDAgMDAtNS44MjcgNC43NTdDMS43MTMgNS40NDcgMCA3Ljk0NSAwIDEwLjQ5YzAgMS42NjYuNzEzIDMuMjgzIDEuOTk4IDQuNDQ4LS4xMTkuNS0uMTkgMS0uMTkgMS40OTkgMCAzLjQwMSAyLjc1OSA1Ljk0NiA1Ljk0NiA1Ljk0Ni42NDIgMCAxLjI2LS4wOTUgMS44OC0uMzA5YTUuOTYgNS45NiAwIDAwNC4xNjIgMS43MTN6Ij48L3BhdGg%2BPC9zdmc%2B" />
+  <img alt="Google Gemini" height="20" align="absmiddle" src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" />
+</p>
+
+<p>
+  <strong>Harness：</strong>
+  <img alt="Codex" height="20" align="absmiddle" src="https://img.shields.io/badge/Codex-202A39?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgZmlsbC1ydWxlPSJldmVub2RkIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggY2xpcC1ydWxlPSJldmVub2RkIiBkPSJNOC4wODYuNDU3YTYuMTA1IDYuMTA1IDAgMDEzLjA0Ni0uNDE1YzEuMzMzLjE1MyAyLjUyMS43MiAzLjU2NCAxLjdhLjExNy4xMTcgMCAwMC4xMDcuMDI5YzEuNDA4LS4zNDYgMi43NjItLjIyNCA0LjA2MS4zNjZsLjA2My4wMy4xNTQuMDc2YzEuMzU3LjcwMyAyLjMzIDEuNzcgMi45MTggMy4xOTguMjc4LjY3OS40MTggMS4zODguNDIxIDIuMTI2YTUuNjU1IDUuNjU1IDAgMDEtLjE4IDEuNjMxLjE2Ny4xNjcgMCAwMC4wNC4xNTUgNS45ODIgNS45ODIgMCAwMTEuNTc4IDIuODkxYy4zODUgMS45MDEtLjAxIDMuNjE1LTEuMTgzIDUuMTRsLS4xODIuMjJhNi4wNjMgNi4wNjMgMCAwMS0yLjkzNCAxLjg1MS4xNjIuMTYyIDAgMDAtLjEwOC4xMDJjLS4yNTUuNzM2LS41MTEgMS4zNjQtLjk4NyAxLjk5Mi0xLjE5OSAxLjU4Mi0yLjk2MiAyLjQ2Mi00Ljk0OCAyLjQ1MS0xLjU4My0uMDA4LTIuOTg2LS41ODctNC4yMS0xLjczNmEuMTQ1LjE0NSAwIDAwLS4xNC0uMDMyYy0uNTE4LjE2Ny0xLjA0LjE5MS0xLjYwNC4xODVhNS45MjQgNS45MjQgMCAwMS0yLjU5NS0uNjIyIDYuMDU4IDYuMDU4IDAgMDEtMi4xNDYtMS43ODFjLS4yMDMtLjI2OS0uNDA0LS41MjItLjU1MS0uODIxYTcuNzQgNy43NCAwIDAxLS40OTUtMS4yODMgNi4xMSA2LjExIDAgMDEtLjAxNy0zLjA2NC4xNjYuMTY2IDAgMDAuMDA4LS4wNzQuMTE1LjExNSAwIDAwLS4wMzctLjA2NCA1Ljk1OCA1Ljk1OCAwIDAxLTEuMzgtMi4yMDIgNS4xOTYgNS4xOTYgMCAwMS0uMzMzLTEuNTg5IDYuOTE1IDYuOTE1IDAgMDEuMTg4LTIuMTMyYy40NS0xLjQ4NCAxLjMwOS0yLjY0OCAyLjU3Ny0zLjQ5My4yODItLjE4OC41NS0uMzM0LjgwMi0uNDM4LjI4Ni0uMTIuNTczLS4yMi44NjEtLjMwNGEuMTI5LjEyOSAwIDAwLjA4Ny0uMDg3QTYuMDE2IDYuMDE2IDAgMDE1LjYzNSAyLjMxQzYuMzE1IDEuNDY0IDcuMTMyLjg0NiA4LjA4Ni40NTd6bS0uODA0IDcuODVhLjg0OC44NDggMCAwMC0xLjQ3My44NDJsMS42OTQgMi45NjUtMS42ODggMi44NDhhLjg0OS44NDkgMCAwMDEuNDYuODY0bDEuOTQtMy4yNzJhLjg0OS44NDkgMCAwMC4wMDctLjg1NGwtMS45NC0zLjM5M3ptNS40NDYgNi4yNGEuODQ5Ljg0OSAwIDAwMCAxLjY5NWg0Ljg0OGEuODQ5Ljg0OSAwIDAwMC0xLjY5NmgtNC44NDh6Ij48L3BhdGg%2BPC9zdmc%2B" />
+  <img alt="Antigravity" height="20" align="absmiddle" src="https://img.shields.io/badge/Antigravity-3974DC?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgZmlsbC1ydWxlPSJldmVub2RkIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggZD0iTTIxLjc1MSAyMi42MDdjMS4zNCAxLjAwNSAzLjM1LjMzNSAxLjUwOC0xLjUwOEMxNy43MyAxNS43NCAxOC45MDQgMSAxMi4wMzcgMSA1LjE3IDEgNi4zNDIgMTUuNzQuODE1IDIxLjFjLTIuMDEgMi4wMDkuMTY3IDIuNTExIDEuNTA3IDEuNTA2IDUuMTkyLTMuNTE3IDQuODU3LTkuNzE0IDkuNzE1LTkuNzE0IDQuODU3IDAgNC41MjIgNi4xOTcgOS43MTQgOS43MTV6Ij48L3BhdGg%2BPC9zdmc%2B" />
+  <img alt="T3 Code" height="20" align="absmiddle" src="https://img.shields.io/badge/T3%20Code-984478?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjE1LjUzMDkgMzcgOTQuMzk0MSA1Ni45NiIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zMy40NTA5IDkzVjQ3LjU2SDE1LjUzMDlWMzdINjQuMzMwOVY0Ny41Nkg0Ni40MTA5VjkzSDMzLjQ1MDlaTTg2LjcyNTMgOTMuOTZDODIuODMyIDkzLjk2IDc4Ljk2NTMgOTMuNDUzMyA3NS4xMjUzIDkyLjQ0QzcxLjI4NTMgOTEuMzczMyA2OC4wMzIgODkuODggNjUuMzY1MyA4Ny45Nkw3MC40MDUzIDc4LjA0QzcyLjUzODYgNzkuNTg2NyA3NS4wMTg2IDgwLjgxMzMgNzcuODQ1MyA4MS43MkM4MC42NzIgODIuNjI2NyA4My41MjUzIDgzLjA4IDg2LjQwNTMgODMuMDhDODkuNjU4NiA4My4wOCA5Mi4yMTg2IDgyLjQ0IDk0LjA4NTMgODEuMTZDOTUuOTUyIDc5Ljg4IDk2Ljg4NTMgNzguMTIgOTYuODg1MyA3NS44OEM5Ni44ODUzIDczLjc0NjcgOTYuMDU4NiA3Mi4wNjY3IDk0LjQwNTMgNzAuODRDOTIuNzUyIDY5LjYxMzMgOTAuMDg1MyA2OSA4Ni40MDUzIDY5SDgwLjQ4NTNWNjAuNDRMOTYuMDg1MyA0Mi43Nkw5Ny41MjUzIDQ3LjRINjguMTY1M1YzN0gxMDcuMzY1VjQ1LjRMOTEuODQ1MyA2My4wOEw4NS4yODUzIDU5LjMySDg5LjA0NTNDOTUuOTI1MyA1OS4zMiAxMDEuMTI1IDYwLjg2NjcgMTA0LjY0NSA2My45NkMxMDguMTY1IDY3LjA1MzMgMTA5LjkyNSA3MS4wMjY3IDEwOS45MjUgNzUuODhDMTA5LjkyNSA3OS4wMjY3IDEwOS4wOTkgODEuOTg2NyAxMDcuNDQ1IDg0Ljc2QzEwNS43OTIgODcuNDggMTAzLjI1OSA4OS42OTMzIDk5Ljg0NTMgOTEuNEM5Ni40MzIgOTMuMTA2NyA5Mi4wNTg2IDkzLjk2IDg2LjcyNTMgOTMuOTZaIi8%2BPC9zdmc%2B" />
+</p>
+
+<p>
+  <strong>Terminal：</strong>
+  <img alt="Ghostty" height="20" align="absmiddle" src="https://img.shields.io/badge/Ghostty-3551F3?style=flat-square&amp;logo=ghostty&amp;logoColor=white" />
+  <img alt="Otty" height="20" align="absmiddle" src="https://img.shields.io/badge/Otty-45454C?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjExNyAxNTQgMjUwIDI1MCI%2BPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjI0IiB0cmFuc2Zvcm09InJvdGF0ZSg5IDIzNyAyNzIpIiBkPSJNMTUyIDIyNGwzNSAzMi0zNSAzMk0zMTEgMjI2djYwbS0yNS00NSA1MCAzMG0wLTMwLTUwIDMwTTIwNiAzMzRoNjIiLz48L3N2Zz4%3D" />
+</p>
+
 
 ## ✨ Github Status
 
