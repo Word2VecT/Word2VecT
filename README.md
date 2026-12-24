@@ -3,8 +3,8 @@
 ## 👨🏻‍💻 About Me
 
 - 🤔 Learning NLP、DL、LLM especially Data4LLM and LLM4data.
-- 🏫 Currently a senior undergraduate student in [BUPT](https://www.bupt.edu.cn/) [School of Computer Science](https://scs.bupt.edu.cn/).
-- 🎓 Major in Computer Science (CS).
+- 🏫 Currently a master's student in the [Department of Automation (DA)](https://www.au.tsinghua.edu.cn/), [Tsinghua University (THU)](https://www.tsinghua.edu.cn/).
+- 🎓 Major in Artificial Intelligence (AI).
 - 🔭 Stay hungry, stay foolish.
 
 ## 🤝 Connect with Me
